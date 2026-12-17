@@ -5,10 +5,10 @@
 window.PORTFOLIO_DATA = {
   profile: {
     name: 'Mohamed Baqer Majid',
-    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=256&q=80',
+    avatar: '',
     greeting: 'Hello, I’m',
     role: 'backend & networking engineer',
-    email: 'mb132431@gmail.com',
+    email: 'contact@mohamedbaqer.com',
     year: '2026',
     links: [
       { label: 'GitHub', href: 'https://github.com/mhmd-0x180' },
@@ -105,6 +105,10 @@ window.PORTFOLIO_DATA = {
       tagline: '3-node .NET 10 SignalR cluster benchmarked on AWS EC2',
       role: 'Backend & Infrastructure',
       repo: 'https://github.com/mhmd-0x180/distributed-chat-gateway',
+      cover: './assets/distriputed-chat/distriputed-chat-system.jpeg',
+      media: [
+        { type: 'image', src: './assets/distriputed-chat/distriputed-chat-system.jpeg' }
+      ],
       stack: ['.NET 10', 'SignalR', 'Redis 7', 'PostgreSQL 16', 'MessagePack', 'Docker', 'AWS EC2'],
       summary:
         'Clustered 3-node ASP.NET Core SignalR WebSocket gateway using MessagePack framing, custom targeted Redis routing (A/B toggleable against StockBackplane), bounded async PostgreSQL batching, and sequence-based gap detection/replay verified under mid-run node-kill chaos tests. Fixed head-of-line blocking in the Redis subscriber for 4.38× lower p99 latency, and benchmarked across a 5-node AWS EC2 topology (3,869 DM/s at 6.85 ms p50 with 0 gaps; 30K/s steady-state mixed; 74.2K/s peak fan-out).',
@@ -151,14 +155,14 @@ window.PORTFOLIO_DATA = {
       tagline: '128 Hz deterministic loop & rollback netcode',
       role: 'Netcode & Systems',
       repo: 'https://github.com/mhmd-0x180/tacticalShooterGame-bgfx',
-      cover: './assets/fps/Screenshot 2026-11-21 111459.png',
+      cover: './assets/fps/Screenshot 2026-11-21 111459.webp',
       media: [
-        { type: 'youtube', id: '1G5HQAbkyko', poster: './assets/fps/Screenshot 2026-11-21 111459.png' },
-        { type: 'image', src: './assets/fps/Screenshot 2026-11-21 111459.png' },
-        { type: 'image', src: './assets/fps/Screenshot 2026-11-21 115427.png' },
-        { type: 'image', src: './assets/fps/Screenshot 2026-11-21 115447.png' },
-        { type: 'image', src: './assets/fps/Screenshot 2026-11-21 115458.png' },
-        { type: 'image', src: './assets/fps/Screenshot 2026-11-21 115514.png' }
+        { type: 'youtube', id: '1G5HQAbkyko', poster: './assets/fps/Screenshot 2026-11-21 111459.webp' },
+        { type: 'image', src: './assets/fps/Screenshot 2026-11-21 111459.webp' },
+        { type: 'image', src: './assets/fps/Screenshot 2026-11-21 115427.webp' },
+        { type: 'image', src: './assets/fps/Screenshot 2026-11-21 115447.webp' },
+        { type: 'image', src: './assets/fps/Screenshot 2026-11-21 115458.webp' },
+        { type: 'image', src: './assets/fps/Screenshot 2026-11-21 115514.webp' }
       ],
       stack: ['Valve GNS', 'Rollback Netcode', 'bgfx', 'JoltPhysics', 'SDL3', 'C++'],
       summary:

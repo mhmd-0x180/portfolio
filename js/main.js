@@ -242,7 +242,6 @@
       body.append(head, title, tag, foot);
       card.append(media, body);
 
-      attachGlow(card);
       card.addEventListener('click', () => openModal(project));
       grid.appendChild(card);
     });
